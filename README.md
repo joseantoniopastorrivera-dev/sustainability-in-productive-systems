@@ -1,37 +1,47 @@
-# 🌱 Sostenibilidad aplicada al sistema productivo
+<p align="center">
+  <img src="docs/assets/header.svg" alt="Sustainability: 2nd year of DAM, applied to productive systems" width="100%">
+</p>
 
-Apuntes y prácticas del módulo de Sostenibilidad de 2º de DAM (curso 2026-27, IES Isidra de Guzmán): ODS, criterios ASG, retos ambientales y sociales, y sostenibilidad en la vida profesional y personal. Las prácticas son en grupo (José Antonio, Noelia y Alfonso).
+<p align="center"><b>Applied sustainability: SDGs, ESG criteria, environmental and social challenges, and sustainable decisions.</b></p>
 
-*Applied sustainability coursework for the 2nd year of DAM: SDGs, ESG criteria, environmental and social challenges, and sustainable decision-making.*
-
----
-
-## 🗂️ Estructura del Repositorio
-
-- **`presentacion-sostenibilidad-2dam-2026-2027.pdf`**: presentación del módulo.
-
-### 🌍 `ut1-sostenibilidad-ods-asg/`
-
-Guía didáctica, listado de los ODS y las presentaciones de las sesiones 1 (sostenibilidad) y 2 (ASG).
-
-- **`actividad-1-los-ods-tambien-programan/`**: enunciado, trabajo en `.odt` y propuesta técnica sobre el ODS 13 (*green coding*).
-- **`actividad-2-caso-asg-greencode/`**: RA1, actividad 2: análisis del caso ASG de GreenCode, con enunciado y entrega en `.odt` y `.pdf`.
-- **`actividad-3-inversion-responsable/`**: enunciado, ejemplo resuelto y entrega sobre inversión responsable.
-
-### ♻️ `ut2-retos-ambientales-y-sociales/`
-
-Apuntes de la unidad y `practica-investigacion-ut2/`: enunciado, ejemplo resuelto, la práctica entregada y su versión corregida.
-
-### 🧭 `ut3-sostenibilidad-profesional-y-personal/`
-
-Guía didáctica y `practica-ut3/`: práctica de decisiones sostenibles, la revisión recibida y la versión final con las correcciones.
+Notes and practicals for the Sustainability module, 2nd year of DAM, 2026-27, IES Isidra de Guzmán. The practicals are group work by José Antonio, Noelia and Alfonso. The module introduction is in `presentacion-sostenibilidad-2dam-2026-2027.pdf`.
 
 ---
 
-## 📝 Notas
+## Units
 
-- Los documentos (`.pdf`, `.odt`, `.docx`) se tratan como binarios en `.gitattributes`.
-- Las guías y guiones de defensa oral son material personal y no se suben (`.gitignore`).
+| Folder | Unit | Contents |
+| --- | --- | --- |
+| `ut1-sostenibilidad-ods-asg/` | UT1 SDGs and ESG | Teaching guide, the list of SDGs and the slides for session 1 (sustainability) and session 2 (ESG) |
+| `ut2-retos-ambientales-y-sociales/` | UT2 Environmental and social challenges | Unit notes and `practica-investigacion-ut2/`: brief, solved example, the submitted practical and its corrected version |
+| `ut3-sostenibilidad-profesional-y-personal/` | UT3 Professional and personal sustainability | Teaching guide and `practica-ut3/`: the sustainable decisions practical, the review received and the final version with the corrections |
+
+<details>
+<summary><b>UT1 activities</b></summary>
+
+| Folder | Activity |
+| --- | --- |
+| `actividad-1-los-ods-tambien-programan/` | Brief, the work in `.odt` and a technical proposal on SDG 13 (green coding) |
+| `actividad-2-caso-asg-greencode/` | Learning outcome 1, activity 2: analysis of the GreenCode ESG case, with brief and submission in `.odt` and `.pdf` |
+| `actividad-3-inversion-responsable/` | Brief, solved example and submission on responsible investment |
+
+</details>
 
 ---
-&copy; 2026-2027 José Antonio Pastor Rivera | IES Isidra de Guzmán (DAM)
+
+## Notes
+
+| Rule | Detail |
+| --- | --- |
+| Binary documents | `.gitattributes` treats `.pdf`, `.odt` and `.docx` as binary |
+| Personal material | Oral defence guides and scripts stay out of the repository (`.gitignore`) |
+
+---
+
+## Maintainer
+
+| | Name | GitHub | Role |
+| --- | --- | --- | --- |
+| <img src="https://github.com/joseantoniopastorrivera-dev.png?size=120" width="60" height="60" alt="José Antonio Pastor Rivera"> | **José Antonio Pastor Rivera** | [@joseantoniopastorrivera-dev](https://github.com/joseantoniopastorrivera-dev) | Student |
+
+&copy; 2026-2027 José Antonio Pastor Rivera, IES Isidra de Guzmán (DAM).
