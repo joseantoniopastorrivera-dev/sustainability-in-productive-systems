@@ -32,7 +32,7 @@ The repository holds documents only: open the `.pdf` files in any viewer and the
 
 | Folder | Activity |
 | --- | --- |
-| `actividad-1-los-ods-tambien-programan/` | Brief in `.pdf` (first and final versions), the work in `.odt` and a technical proposal on SDG 13 (green coding) |
+| `actividad-1-los-ods-tambien-programan/` | Brief in `.pdf` (first and final versions) |
 | `actividad-2-caso-asg-greencode/` | Learning outcome 1, activity 2: analysis of the GreenCode ESG case, with the brief in `.docx`, the submission in `.odt` and `.pdf`, and a copy of the UT2 research brief and solved example |
 | `actividad-3-inversion-responsable/` | Brief in `.docx` and `.pdf`, solved example and submission on responsible investment |
 
